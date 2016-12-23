@@ -1,1 +1,1 @@
-![logo](https://github.com/jezpi/pigoda/blob/master/images/logo.png?raw=true)
+Pigoda
